@@ -1,0 +1,17 @@
+unittest = 测试模块专用名
+testcase = 测试案例
+assert = 断言
+assertEqual = 断言结果值相等
+assertIsInstance = 断言类型相同
+
+import unittest                                              （调用测试模块）
+from 文件名 import 函数
+class text_测试项目名（unittest.TestCase）:       建一个测试类（属性是测试用的案例）
+    def setUp(self) :                                           之后每造一次实例都用下面的值
+        self.变量名 = 函数（）                              调用函数并附加一个变量名方便使用
+    def test_default_raise(self):                          调用测试类里的函数
+        self.my_employee.give_raise()                  采用默认参数不用给值
+        self.assertEqual(   ,    )                              断言最终结果值等于预测值
+
+if __name__ == '__main__':                               假设运行程序，这个程序就是当前文件
+    unittest.main()                                              只需要返回测试结果，不需要返回代码运行结果
